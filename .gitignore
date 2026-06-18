@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+backend/.env
+node_modules/
+frontend/dist/
+.ipynb_checkpoints/
+ml/models/*
+!ml/models/.gitkeep
+!ml/models/metrics.json

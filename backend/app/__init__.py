@@ -1,0 +1,1 @@
+"""CrudeTrack FastAPI application."""
